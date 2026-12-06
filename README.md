@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Celestina 👋
+Data Analyst | Excel | Power BI | SQL
 
-<!--
-**celestina-ashimi/Celestina-Ashimi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I turn messy data into clean dashboards that help businesses decide.
 
-Here are some ideas to get you started:
+### My Skills
+- Excel, Power BI, SQL, Python
+- Data Cleaning, Dashboards, DAX
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### My Projects
+- [Sales Dashboard - Power BI]
+- [HR Attrition Analysis - Excel]
+
+📩 Connect with me on LinkedIn: https://www.linkedin.com/in/celestina-ashimi-1452a6252?
+
 -->
